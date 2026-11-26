@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MISKAR — The World of Arabian Attar</title>
+<meta name="description" content="MISKAR — luxury Arabian attar and oud fragrance. Timeless oils, slowly distilled and hand-filled for the modern connoisseur.">
+<meta name="theme-color" content="#5C1700">
+<link rel="preload" href="assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/hero.webp" as="image" media="(min-width:901px)">
+<link rel="preload" href="assets/img/hero-m.webp" as="image" media="(max-width:900px)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%235C1700'/%3E%3Ctext x='32' y='46' font-family='Arial' font-weight='700' font-size='38' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="loader" aria-hidden="true">
+  <div class="lw">MISKAR<span>MISKAR</span></div>
+  <div class="lcap">The world of attar</div>
+  <div class="lbar"><i></i></div>
+</div>
+<div class="cursor" aria-hidden="true"></div>
+
+<header class="hdr" id="hdr">
+  <a href="#top" class="logo" aria-label="Miskar home">MISKAR</a>
+  <nav class="nav" aria-label="Primary">
+    <a href="#top">Home</a><a href="#shop">All Products</a><a href="#collections">Shop</a><a href="#shop" data-filter="new">New arrivals</a><a href="#gift">Gift sets</a>
+  </nav>
+  <div class="icons">
+    <a href="#shop" class="ic hide-m" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+    <a href="#shop" class="ic hide-m" aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.6 4.2 4.2 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></a>
+    <button class="ic" id="bagBtn" aria-label="Shopping bag"><svg viewBox="0 0 24 24"><path d="M5.5 8h13l-1 12.5h-11Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="cnt" id="cnt">0</span></button>
+    <button class="burger" id="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+  </div>
+</header>
+<nav class="mnav" aria-label="Mobile">
+  <a href="#top">Home <small>01</small></a><a href="#shop">All Products <small>02</small></a><a href="#collections">Shop <small>03</small></a><a href="#making">The Making <small>04</small></a><a href="#gift">Gift sets <small>05</small></a>
+</nav>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero__media">
+    <img class="d" src="assets/img/hero.webp" alt="A hand holding a Miskar crystal attar bottle against a white thobe" fetchpriority="high">
+    <video class="d" id="heroVid" muted playsinline loop preload="none" poster="assets/img/hero.webp"><source data-src="assets/video/hero.mp4" type="video/mp4"></video>
+    <img class="m" src="assets/img/hero-m.webp" alt="A Miskar crystal attar bottle held at the chest">
+    <div class="hero__tint"></div>
+    <div class="hero__shade"></div>
+  </div>
+  <i class="gl gl--v"></i><i class="gl gl--h"></i>
+  <div class="hero__thumbs">
+    <a href="#film" class="thumb thumb--a" data-film aria-label="Play the Miskar film"><img src="assets/img/thumb-oud.webp" alt="Agarwood with an attar bottle"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></a>
+    <a href="#shop" class="thumb thumb--b"><img src="assets/img/thumb-smoke.webp" alt="Attar bottle with incense smoke and gift box"></a>
+    <a href="#gift" class="thumb thumb--c"><img src="assets/img/thumb-gold.webp" alt="Gold perfume bottle and box"></a>
+  </div>
+  <div class="hero__copy">
+    <h1 class="hero__title"><span class="ln"><span>Enter The World</span></span><span class="ln"><span>Of Miskar</span></span></h1>
+    <p class="hero__p">Discover the timeless art of Arabian attar, thoughtfully curated for the modern connoisseur seeking something truly distinctive.</p>
+    <div class="hero__btns"><a href="#collections" class="btn">Explore Collections</a><a href="#shop" class="btn">Shop Now</a></div>
+  </div>
+  <div class="hero__scroll">Scroll <i></i></div>
+</section>
+
+<!-- STATEMENT -->
+<section class="statement">
+  <span class="eyebrow">The House of Miskar</span>
+  <p id="stmt">Every drop of Miskar begins as wood, rose and resin — soaked for weeks, distilled for days over a slow fire, then aged in silence until it becomes something you wear for a lifetime.</p>
+  <div class="meta">
+    <div class="stat"><b data-count="70">0</b><span>kg of agarwood per tola</span></div>
+    <div class="stat"><b data-count="21">0</b><span>days of soaking</span></div>
+    <div class="stat"><b data-count="12">0</b><span>hours on the skin</span></div>
+    <div class="stat"><b data-count="100">0</b><span>% pure, alcohol-free</span></div>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section class="sec" id="collections">
+  <div class="sec__head">
+    <div><span class="eyebrow">Collections</span><h2 class="h2">Four families.<br>One <em>signature</em>.</h2></div>
+    <p class="lead">From the dark depth of aged Cambodian oud to the dew of Taif rose — choose the soul of your scent.</p>
+  </div>
+  <div class="cols">
+    <a href="#shop" data-filter="oud" class="col reveal"><span class="col__n">01</span><img src="assets/img/thumb-oud.webp" alt="Oud collection" loading="lazy"><div class="col__t"><div><h3>Oud</h3><p>Smoky · Resinous · Deep</p></div><span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a href="#shop" data-filter="floral" class="col reveal"><span class="col__n">02</span><img src="assets/img/rose.webp" alt="Floral collection" loading="lazy"><div class="col__t"><div><h3>Floral</h3><p>Taif Rose · Jasmine</p></div><span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a href="#shop" data-filter="musk" class="col reveal"><span class="col__n">03</span><img src="assets/img/p-musk.webp" alt="Musk collection" loading="lazy"><div class="col__t"><div><h3>Musk</h3><p>Clean · Powdery · Soft</p></div><span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a href="#shop" data-filter="amber" class="col reveal"><span class="col__n">04</span><img src="assets/img/ingredients.webp" alt="Amber and woods collection" loading="lazy"><div class="col__t"><div><h3>Amber &amp; Woods</h3><p>Saffron · Sandal · Resin</p></div><span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+  </div>
+</section>
+
+<!-- MAKING FILM -->
+<section class="making" id="making">
+  <div class="making__pin">
+    <canvas id="film" aria-label="The making of Miskar Royal Oud, from raw agarwood to a sealed crystal bottle"></canvas>
+    <div class="making__shade"></div>
+    <div class="prog"><i id="prog"></i></div>
+    <div class="making__loading" id="fload">Loading film 0%</div>
+    <div class="making__intro" id="mIntro">
+      <span class="eyebrow">The Making · Royal Oud</span>
+      <h2 class="h2">From ancient wood<br>to <em>liquid gold</em>.</h2>
+      <p class="lead">Follow a single bottle of Miskar Royal Oud — from raw agarwood to the final crystal seal.</p>
+      <div class="hint">Scroll to distil<i></i></div>
+    </div>
+    <div class="rail" id="rail">
+      <button data-ch="0"><span>The Wood</span><i></i></button>
+      <button data-ch="1"><span>The Soak</span><i></i></button>
+      <button data-ch="2"><span>The Deg</span><i></i></button>
+      <button data-ch="3"><span>First Drop</span><i></i></button>
+      <button data-ch="4"><span>The Bottle</span><i></i></button>
+    </div>
+    <div class="hud" id="hud">
+      <div class="hud__num"><span id="chNum">01</span><small>/05</small></div>
+      <div class="hud__cap">
+        <div class="cap"><span class="eyebrow">Raw material</span><h3>Resin-rich agarwood</h3><p>Hand-selected heartwood from aged Aquilaria trees, dark with the precious resin that becomes oud.</p></div>
+        <div class="cap"><span class="eyebrow">Patience</span><h3>Soaked in copper</h3><p>The chips rest in pure water inside a hammered copper deg for three weeks, softening the wood to release its soul.</p></div>
+        <div class="cap"><span class="eyebrow">Distillation</span><h3>Ten days of slow fire</h3><p>A gentle wood flame keeps the still alive day and night. Fragrant steam rises, travels the copper arc and cools.</p></div>
+        <div class="cap"><span class="eyebrow">The first drop</span><h3>Liquid gold appears</h3><p>Oil separates from water, drop by drop. Seventy kilograms of wood yield barely a single tola of oud.</p></div>
+        <div class="cap"><span class="eyebrow">Hand-filled</span><h3>Sealed in crystal</h3><p>Aged oil is hand-poured into our faceted crystal flacon and crowned with an engraved gold dome.</p></div>
+      </div>
+      <div class="hud__meta" id="hudMeta"><span id="metaK">Origin</span><b id="metaV">Assam · Cambodia</b></div>
+    </div>
+    <div class="making__end" id="mEnd">
+      <div class="box">
+        <span class="eyebrow">Signature · 12 ml</span>
+        <h2 class="h2">Miskar<br>Royal Oud</h2>
+        <p class="lead">Aged Cambodian oud, saffron and Taif rose over a base of amber and musk. Twelve hours on skin.</p>
+        <div class="row"><span class="price">AED 1,250</span><button class="btn btn--solid btn--lg" data-add="royal-oud">Add to bag</button><a href="#shop" class="btn btn--lg">Shop all attars</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section class="sec shop" id="shop">
+  <div class="sec__head">
+    <div><span class="eyebrow">Signature attars</span><h2 class="h2">The Miskar<br><em>collection</em>.</h2></div>
+    <div class="filters" id="filters">
+      <button class="on" data-f="all">All</button><button data-f="oud">Oud</button><button data-f="floral">Floral</button><button data-f="musk">Musk</button><button data-f="amber">Amber &amp; Woods</button><button data-f="new">New</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<!-- SPOTLIGHT -->
+<section class="spot" id="spot">
+  <div class="spot__in">
+    <div class="spot__vis">
+      <div class="ring"><svg viewBox="0 0 300 300"><defs><path id="cp" d="M150,150 m-140,0 a140,140 0 1,1 280,0 a140,140 0 1,1 -280,0"/></defs><text><textPath href="#cp">Cambodian oud · Saffron · Taif rose · Amber · White musk · Aged in silence ·</textPath></text></svg></div>
+      <div class="ring ring--2"></div>
+      <img src="assets/img/p-royal-oud.webp" alt="Miskar Royal Oud crystal bottle" id="spotImg" loading="lazy">
+      <div class="note-chip nc1"><small>Top</small>Saffron · Bergamot</div>
+      <div class="note-chip nc2"><small>Heart</small>Taif Rose · Oud</div>
+      <div class="note-chip nc3"><small>Base</small>Amber · Musk</div>
+    </div>
+    <div class="spot__copy">
+      <span class="eyebrow">Fragrance of the month</span>
+      <h2 class="h2">Royal Oud,<br>aged <em>seven</em> years.</h2>
+      <p class="lead">Our most treasured oil. Distilled from wild Cambodian agarwood, rested in glass for seven years and blended by hand in small batches of only 300 bottles.</p>
+      <div class="pyramid">
+        <div><span>Top</span>Saffron, Bergamot, Pink pepper</div>
+        <div><span>Heart</span>Taif rose, Cambodian oud</div>
+        <div><span>Base</span>Amber, Sandalwood, White musk</div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+        <div class="qty"><button data-q="-1" aria-label="Decrease">−</button><span id="q">1</span><button data-q="1" aria-label="Increase">+</button></div>
+        <button class="btn btn--solid btn--lg" id="spotAdd">Add to bag — AED 1,250</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ORIGINS -->
+<section class="origins" id="origins">
+  <div class="origins__pin">
+    <div class="origins__track" id="otrack">
+      <div class="o-intro"><span class="eyebrow">Origins</span><h2 class="h2">Gathered from<br>the <em>ends</em> of<br>the earth.</h2><p class="lead">We travel to the source of every note — forests, valleys and markets that have perfumed the world for centuries.</p></div>
+      <div class="o-card wide"><div class="im"><img src="assets/img/forest.webp" alt="Agarwood forest at dawn" loading="lazy"></div><div class="cap2"><div><span class="n">01 — ASSAM &amp; CAMBODIA</span><h3>The agarwood forests</h3></div><p>Wild Aquilaria trees that have taken decades to form their dark, fragrant resin.</p></div></div>
+      <div class="o-card"><div class="im"><img src="assets/img/rose.webp" alt="Freshly picked Taif roses" loading="lazy"></div><div class="cap2"><div><span class="n">02 — TAIF</span><h3>Dawn-picked roses</h3></div></div></div>
+      <div class="o-card"><div class="im"><img src="assets/img/ingredients.webp" alt="Saffron, amber resin, oud chips and rose petals" loading="lazy"></div><div class="cap2"><div><span class="n">03 — THE SOUQ</span><h3>Saffron, amber &amp; musk</h3></div></div></div>
+      <div class="o-card wide"><div class="im"><img src="assets/img/final-bottle.webp" alt="The finished Royal Oud bottle in the Miskar atelier" loading="lazy"></div><div class="cap2"><div><span class="n">04 — THE ATELIER</span><h3>Blended by hand</h3></div><p>Every Miskar oil is aged, blended and filled by hand in our atelier.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GIFT -->
+<section class="gift" id="gift">
+  <div class="gift__img"><img src="assets/img/giftset.webp" alt="Miskar gift set with three crystal attar bottles" loading="lazy"></div>
+  <div class="gift__copy">
+    <span class="eyebrow">Gift sets</span>
+    <h2 class="h2">A gift that<br>lingers.</h2>
+    <p class="lead">Three of our signature oils in hand-lacquered boxes lined with gold arabesque, with a gold applicator and a handwritten card.</p>
+    <ul class="gift__list"><li>Royal Oud · 3 ml<span>Oud</span></li><li>Ward Taifi · 3 ml<span>Floral</span></li><li>Amber Sultan · 3 ml<span>Amber</span></li></ul>
+    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="price">AED 890</span><button class="btn btn--solid btn--lg" data-add="gift-trio">Add gift set</button></div>
+  </div>
+</section>
+
+<!-- PROMISE -->
+<section class="promise">
+  <div class="reveal"><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 6.5 6 10a6 6 0 0 1-12 0c0-3.5 3-6 6-10Z"/></svg><b>100% pure oils</b><p>Alcohol-free, concentrated attar.</p></div>
+  <div class="reveal"><svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12"/><path d="M4 12h16M12 8v12M8 8c-2-3 2-5 4 0 2-5 6-3 4 0"/></svg><b>Complimentary gifting</b><p>Every order arrives in our signature box.</p></div>
+  <div class="reveal"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><b>Express delivery</b><p>Across the GCC in 1–3 days.</p></div>
+  <div class="reveal"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6Z"/><path d="m9 12 2 2 4-4"/></svg><b>Authenticity sealed</b><p>Batch-numbered and hand-signed.</p></div>
+</section>
+
+<!-- BOUTIQUE -->
+<section class="bout" id="boutique">
+  <div class="bout__img"><img src="assets/img/boutique.webp" alt="The Miskar boutique with backlit crystal bottles and incense" loading="lazy"></div>
+  <div class="bout__copy">
+    <span class="eyebrow">The Majlis</span>
+    <h2 class="h2">Visit our boutique<br>for a private <em>scenting</em>.</h2>
+    <p class="lead">Sit with our perfumers, discover your oil under the smoke of bakhoor, and leave with a blend that is yours alone.</p>
+    <div class="row"><a href="#" class="btn btn--solid btn--lg">Book an appointment</a><a href="#" class="btn btn--lg">Find a boutique</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="news">
+    <div><span class="eyebrow">The Miskar Circle</span><h2 class="h2" style="margin-top:20px">Be the first to<br>discover new oils.</h2></div>
+    <form id="newsF"><input type="email" required placeholder="Your email address" aria-label="Email"><button>Join →</button></form>
+  </div>
+  <div class="foot">
+    <div><div class="logo" style="font-size:40px">MISKAR</div><p style="color:var(--mute-2);max-width:320px;margin-top:14px">The timeless art of Arabian attar, curated for the modern connoisseur.</p></div>
+    <div><h5>Shop</h5><ul><li><a href="#shop">All Products</a></li><li><a href="#shop">New arrivals</a></li><li><a href="#gift">Gift sets</a></li><li><a href="#collections">Collections</a></li></ul></div>
+    <div><h5>House</h5><ul><li><a href="#making">The Making</a></li><li><a href="#origins">Origins</a></li><li><a href="#boutique">Boutiques</a></li><li><a href="#">Journal</a></li></ul></div>
+    <div><h5>Care</h5><ul><li><a href="#">Shipping</a></li><li><a href="#">Returns</a></li><li><a href="#">Contact</a></li><li><a href="#">Instagram</a></li></ul></div>
+  </div>
+  <div class="foot__big" id="fbig" aria-hidden="true">MISKAR</div>
+  <div class="foot__bar"><span>© 2026 Miskar Perfumes. All rights reserved.</span><span>Privacy · Terms</span></div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" aria-label="Shopping bag">
+  <div class="drawer__h"><h4>Your bag</h4><button id="bagClose" aria-label="Close bag">Close ✕</button></div>
+  <div class="drawer__items" id="bagItems"></div>
+  <div class="drawer__f"><div class="tot"><span>Subtotal</span><span id="bagTot">AED 0</span></div><a href="#" class="btn btn--solid btn--lg">Checkout</a></div>
+</aside>
+<div class="modal" id="modal"><button class="x" id="mClose">Close ✕</button><video id="mVid" controls playsinline preload="none"><source data-src="assets/video/miskar-film.mp4" type="video/mp4"></video></div>
+<div class="toast" id="toast"><i></i><span id="toastT">Added to bag</span></div>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
